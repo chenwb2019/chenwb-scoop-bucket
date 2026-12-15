@@ -1,20 +1,20 @@
 {
-    "version": "162.0",
+    "version": "162.0.1",
     "description": "a free and open-source web browser developed by the Mozilla Foundation",
     "homepage": "https://www.mozilla.org/firefox/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://ftp.mozilla.org/pub/firefox/releases/162.0/win64/zh-CN/Firefox%20Setup%20162.0.exe#/dl.7z",
-            "hash": "a0097ba41295b40262091f24d66aec075d34d16983543edd02814a2ccf06a52e"
+            "url": "https://ftp.mozilla.org/pub/firefox/releases/162.0.1/win64/zh-CN/Firefox%20Setup%20162.0.1.exe#/dl.7z",
+            "hash": "66e1f620d479ee041eb9a2e5764695fb0a091abe513109dcc0d208a8b8d98bb2"
         },
         "32bit": {
-            "url": "https://ftp.mozilla.org/pub/firefox/releases/162.0/win32/zh-CN/Firefox%20Setup%20162.0.exe#/dl.7z",
-            "hash": "1baa1c4b5639e0864e0f0848de7bec6e143dd6c1f66ed9779b76a0ca93a07a60"
+            "url": "https://ftp.mozilla.org/pub/firefox/releases/162.0.1/win32/zh-CN/Firefox%20Setup%20162.0.1.exe#/dl.7z",
+            "hash": "e8d4687c79bad1ebfabaec8266676144e0651fe1d45b87c2e02761fdb2e34eae"
         },
         "arm64": {
-            "url": "https://ftp.mozilla.org/pub/firefox/releases/162.0/win64-aarch64/zh-CN/Firefox%20Setup%20162.0.exe#/dl.7z",
-            "hash": "9d378579ba8d03d8e0bb42422f90ed8bb36fef041cf598f8b2bc339e3c078912"
+            "url": "https://ftp.mozilla.org/pub/firefox/releases/162.0.1/win64-aarch64/zh-CN/Firefox%20Setup%20162.0.1.exe#/dl.7z",
+            "hash": "c659513de3e5d5f90f680f9ae45c429240aaaa095d0887f68ea5b7423568645d"
         }
     },
     "extract_dir": "core",
