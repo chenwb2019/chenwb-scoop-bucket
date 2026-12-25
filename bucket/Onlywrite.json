@@ -1,13 +1,13 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "description": "A minimal writing application",
     "homepage": "https://gitee.com/knowshub/only-write",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gitee.com/knowshub/only-write/releases/download/Windows-1.4.1/Windows-1.4.1.rar",
-            "hash": "ae48d8bc924403909fb6b0f247267ce14b5bbff8aabb2df4d332b708d105cd50",
-            "extract_dir": "Windows-1.4.1"
+            "url": "https://gitee.com/knowshub/only-write/releases/download/Windows-1.4.2/Windows-1.4.2.rar",
+            "hash": "d3b95f6c109d1482d6906b1e9d6698579c4df0833ab4cbbb3255b35befd4fb2b",
+            "extract_dir": "Windows-1.4.2"
         }
     },
     "post_install": [
